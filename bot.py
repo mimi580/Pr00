@@ -117,10 +117,10 @@ CONFIG = {
 
     # ── Risk / Martingale ──────────────────────────────────────
     "initial_stake":    _env("INITIAL_STAKE",   0.35),
-    "martingale_mul":   _env("MARTINGALE_MUL",  1.5),
+    "martingale_mul":   _env("MARTINGALE_MUL",  1.9),
     "max_losses":       _env("MAX_LOSSES",       5),
-    "target_profit":    _env("TARGET_PROFIT",    5.0),
-    "stop_loss":        _env("STOP_LOSS",       15.0),
+    "target_profit":    _env("TARGET_PROFIT",    99.0),
+    "stop_loss":        _env("STOP_LOSS",       100.0),
 
     # ── Consecutive loss circuit breaker ──────────────────
     "consec_loss_limit": _env("CONSEC_LOSS_LIMIT",   3),   # pause after N straight losses
